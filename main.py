@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from fastapi import FastAPI, HTTPException
 import openai
 from pydantic import BaseModel
